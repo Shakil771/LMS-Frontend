@@ -3,22 +3,14 @@ import { useParams, useNavigate, Link } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import ReactPlayer from 'react-player';
 import toast from 'react-hot-toast';
-import {
-  HiOutlinePlayCircle,
-  HiOutlineDocumentText,
-  HiOutlineClipboardCheck,
-  HiCheckCircle,
-  HiOutlineDownload,
-  HiOutlineChevronDown,
-  HiOutlineArrowLeft,
-  HiOutlineBadgeCheck,
-} from 'react-icons/hi';
-import { courseApi, lessonApi } from '../api/courseApi';
-import { enrollmentApi } from '../api/enrollmentApi';
-import Spinner from '../components/ui/Spinner';
-import ProgressBar from '../components/ui/ProgressBar';
-import Button from '../components/ui/Button';
-import { ROUTES } from '../constants/routes';
+import { HiOutlineClipboardCheck, HiOutlineDocumentText } from 'react-icons/hi';
+import { HiOutlinePlayCircle } from 'react-icons/hi2';
+// import { courseApi, lessonApi } from '../api/courseApi';
+// import { enrollmentApi } from '../api/enrollmentApi';
+// import Spinner from '../components/ui/Spinner';
+// import ProgressBar from '../components/ui/ProgressBar';
+// import Button from '../components/ui/Button';
+// import { ROUTES } from '../constants/routes';
 
 const LESSON_ICONS = {
   video: HiOutlinePlayCircle,

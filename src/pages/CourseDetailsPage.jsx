@@ -2,17 +2,10 @@ import { useState } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import toast from 'react-hot-toast';
-import {
-  HiOutlineChevronDown,
-  HiOutlinePlayCircle,
-  HiOutlineDocumentText,
-  HiOutlineClipboardCheck,
-  HiOutlineClock,
-  HiOutlineGlobeAlt,
-  HiOutlineHeart,
-  HiHeart,
-  HiCheck,
-} from 'react-icons/hi';
+import { HiCheck, HiHeart, HiOutlineChevronDown, HiOutlineClipboardCheck, HiOutlineClock, HiOutlineDocumentText, HiOutlineGlobeAlt, HiOutlineHeart } from 'react-icons/hi';
+
+import { HiOutlinePlay } from 'react-icons/hi2';
+
 import { courseApi } from '../api/courseApi';
 import { reviewApi } from '../api/reviewApi';
 import { wishlistApi } from '../api/wishlistApi';
@@ -27,7 +20,7 @@ import { ROUTES } from '../constants/routes';
 import { ROLES } from '../constants/roles';
 
 const LESSON_ICONS = {
-  video: HiOutlinePlayCircle,
+  video: HiOutlinePlay,
   pdf: HiOutlineDocumentText,
   article: HiOutlineDocumentText,
   quiz: HiOutlineClipboardCheck,

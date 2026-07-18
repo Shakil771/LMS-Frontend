@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { HiCheckCircle, HiXCircle } from 'react-icons/hi';
-import { authApi } from '../api/authApi';
-import Spinner from '../components/ui/Spinner';
-import Button from '../components/ui/Button';
-import { ROUTES } from '../constants/routes';
+import { authApi } from '../../api/authApi';
+import Spinner from '../../components/ui/Spinner';
+import Button from '../../components/ui/Button';
+import { ROUTES } from '../../constants/routes';
 
 const VerifyEmailPage = () => {
   const [searchParams] = useSearchParams();

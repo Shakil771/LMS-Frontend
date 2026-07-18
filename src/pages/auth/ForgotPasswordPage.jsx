@@ -2,10 +2,10 @@ import { useForm } from 'react-hook-form';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { HiCheckCircle } from 'react-icons/hi';
-import { authApi } from '../api/authApi';
-import Input from '../components/ui/Input';
-import Button from '../components/ui/Button';
-import { ROUTES } from '../constants/routes';
+import { authApi } from '../../api/authApi';
+import Input from '../../components/ui/Input';
+import Button from '../../components/ui/Button';
+import { ROUTES } from '../../constants/routes';
 
 const ForgotPasswordPage = () => {
   const [isSent, setIsSent] = useState(false);

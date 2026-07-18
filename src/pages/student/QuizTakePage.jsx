@@ -3,10 +3,10 @@ import { useParams, useNavigate, Link } from 'react-router-dom';
 import { useQuery, useMutation } from '@tanstack/react-query';
 import toast from 'react-hot-toast';
 import { HiCheckCircle, HiXCircle, HiOutlineClock } from 'react-icons/hi';
-import { quizApi } from '../api/quizApi';
-import Spinner from '../components/ui/Spinner';
-import Button from '../components/ui/Button';
-import { cn } from '../utils/cn';
+// import { quizApi } from '../api/quizApi';
+// import Spinner from '../components/ui/Spinner';
+// import Button from '../components/ui/Button';
+// import { cn } from '../utils/cn';
 
 const QuizTakePage = () => {
   const { quizId } = useParams();

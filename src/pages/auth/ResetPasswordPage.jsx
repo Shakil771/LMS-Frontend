@@ -2,10 +2,10 @@ import { useForm } from 'react-hook-form';
 import { useSearchParams, useNavigate, Link } from 'react-router-dom';
 import toast from 'react-hot-toast';
 import { useState } from 'react';
-import { authApi } from '../api/authApi';
-import Input from '../components/ui/Input';
-import Button from '../components/ui/Button';
-import { ROUTES } from '../constants/routes';
+import { authApi } from '../../api/authApi';
+import Input from '../../components/ui/Input';
+import Button from '../../components/ui/Button';
+import { ROUTES } from '../../constants/routes';
 
 const ResetPasswordPage = () => {
   const [searchParams] = useSearchParams();

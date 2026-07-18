@@ -2,13 +2,13 @@ import { Link } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { useState } from 'react';
 import { HiOutlineBookOpen } from 'react-icons/hi';
-import { enrollmentApi } from '../api/enrollmentApi';
-import ProgressBar from '../components/ui/ProgressBar';
-import { CourseCardSkeleton } from '../components/ui/Skeleton';
-import EmptyState from '../components/ui/EmptyState';
-import Button from '../components/ui/Button';
-import { formatDuration } from '../utils/formatters';
-import { ROUTES } from '../constants/routes';
+import { enrollmentApi } from '../../api/enrollmentApi';
+import ProgressBar from '../../components/ui/ProgressBar';
+import { CourseCardSkeleton } from '../../components/ui/Skeleton';
+import EmptyState from '../../components/ui/EmptyState';
+import Button from '../../components/ui/Button';
+import { formatDuration } from '../../utils/formatters';
+import { ROUTES } from '../../constants/routes';
 
 const TABS = [
   { value: '', label: 'All Courses' },

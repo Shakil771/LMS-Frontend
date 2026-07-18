@@ -1,13 +1,13 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import toast from 'react-hot-toast';
 import { HiOutlineHeart } from 'react-icons/hi';
-import { wishlistApi } from '../api/wishlistApi';
-import CourseCard from '../components/course/CourseCard';
-import EmptyState from '../components/ui/EmptyState';
-import { CourseCardSkeleton } from '../components/ui/Skeleton';
-import { Link } from 'react-router-dom';
-import Button from '../components/ui/Button';
-import { ROUTES } from '../constants/routes';
+// import { wishlistApi } from '../api/wishlistApi';
+// import CourseCard from '../components/course/CourseCard';
+// import EmptyState from '../components/ui/EmptyState';
+// import { CourseCardSkeleton } from '../components/ui/Skeleton';
+// import { Link } from 'react-router-dom';
+// import Button from '../components/ui/Button';
+// import { ROUTES } from '../constants/routes';
 
 const WishlistPage = () => {
   const queryClient = useQueryClient();

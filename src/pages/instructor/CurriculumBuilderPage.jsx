@@ -2,15 +2,8 @@ import { useState, useRef } from 'react';
 import { useParams } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import toast from 'react-hot-toast';
-import {
-  HiOutlinePlus,
-  HiOutlineTrash,
-  HiOutlineChevronDown,
-  HiOutlinePlayCircle,
-  HiOutlineDocumentText,
-  HiOutlineCloudUpload,
-  HiOutlineClipboardCheck,
-} from 'react-icons/hi';
+import { HiOutlineChevronDown, HiOutlineClipboardCheck, HiOutlineCloudUpload, HiOutlineDocumentText, HiOutlinePlus, HiOutlineTrash } from 'react-icons/hi';
+
 import { courseApi, sectionApi, lessonApi } from '../../api/courseApi';
 import Button from '../../components/ui/Button';
 import Input from '../../components/ui/Input';
@@ -19,6 +12,7 @@ import Modal from '../../components/ui/Modal';
 import Spinner from '../../components/ui/Spinner';
 import { useDisclosure } from '../../hooks/useDisclosure';
 import { formatDuration } from '../../utils/formatters';
+import { HiOutlinePlayCircle } from 'react-icons/hi2';
 
 const LESSON_TYPE_OPTIONS = [
   { value: 'video', label: 'Video' },

@@ -1,11 +1,11 @@
 import { useParams, Link } from 'react-router-dom';
 import { useQuery, useMutation } from '@tanstack/react-query';
 import { HiOutlineBadgeCheck, HiOutlineDownload } from 'react-icons/hi';
-import { certificateApi } from '../api/certificateApi';
-import Spinner from '../components/ui/Spinner';
-import Button from '../components/ui/Button';
-import { formatDate } from '../utils/formatters';
-import { ROUTES } from '../constants/routes';
+// import { certificateApi } from '../api/certificateApi';
+// import Spinner from '../components/ui/Spinner';
+// import Button from '../components/ui/Button';
+// import { formatDate } from '../utils/formatters';
+// import { ROUTES } from '../constants/routes';
 
 const CertificatePage = () => {
   const { courseId } = useParams();
